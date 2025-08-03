@@ -15,15 +15,19 @@ public class User {
     private Long id;
     private String name;
     private String email;
+    private String address;
+    private String phone;
 
     // Default constructor
     public User() {
     }
 
     // Constructor with parameters
-    public User(String name, String email) {
+    public User(String name, String email, String address, String phone) {
         this.name = name;
         this.email = email;
+        this.address = address;
+        this.phone = phone;
     }
 
     // Getters and Setters
@@ -49,5 +53,21 @@ public class User {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
+    }
+
+    public String getPhone() {
+        return phone;
+    }
+
+    public void setPhone(String phone) {
+        this.phone = phone;
     }
 }
